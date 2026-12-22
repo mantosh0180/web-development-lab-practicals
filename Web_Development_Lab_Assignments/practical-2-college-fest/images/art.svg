@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" role="img" aria-label="Creative art exhibition">
+<rect width="360" height="270" fill="#9a3412"/>
+<circle cx="45" cy="45" r="22" fill="#fdba74" opacity=".6"/>
+<circle cx="320" cy="220" r="30" fill="#fdba74" opacity=".5"/>
+<rect x="75" y="55" width="210" height="160" rx="8" fill="#ffedd5"/><path d="M90 190l65-95 48 62 35-42 35 75" fill="none" stroke="#ea580c" stroke-width="13"/>
+</svg>
