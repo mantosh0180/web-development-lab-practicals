@@ -40,3 +40,6 @@ git push -u origin main
 ## Unit 5 deployment
 
 For the portfolio, import the GitHub repository into Netlify or Vercel. The site is a static HTML/CSS/JavaScript website, so no build command is needed and the publish/root directory can be set to `practical-5-portfolio` if this entire repository is deployed. Alternatively, deploy the portfolio folder as its own repository.
+
+
+Mentor: Mrunmay sir
