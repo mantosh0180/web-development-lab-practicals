@@ -1,1 +1,0 @@
-The portfolio hero artwork is created with CSS. Add personal image assets here if you choose to extend the design.

@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" role="img" aria-label="Student robotics">
-<rect width="360" height="270" fill="#0f766e"/>
-<circle cx="45" cy="45" r="22" fill="#5eead4" opacity=".6"/>
-<circle cx="320" cy="220" r="30" fill="#5eead4" opacity=".5"/>
-<rect x="110" y="80" width="140" height="125" rx="22" fill="#5eead4"/><circle cx="150" cy="135" r="12" fill="#134e4a"/><circle cx="210" cy="135" r="12" fill="#134e4a"/><path d="M150 175h60M180 80V45" stroke="#ccfbf1" stroke-width="10"/>
-</svg>

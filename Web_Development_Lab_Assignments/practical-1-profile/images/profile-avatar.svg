@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-labelledby="title">
-<title id="title">Illustrated profile avatar placeholder</title>
-<rect width="360" height="360" rx="180" fill="#dbeafe"/>
-<circle cx="180" cy="132" r="68" fill="#64748b"/>
-<path d="M65 330c12-76 57-116 115-116s103 40 115 116" fill="#334155"/>
-<circle cx="180" cy="132" r="56" fill="#f1c9a5"/>
-<path d="M124 127c-4-57 32-82 68-82 44 0 67 34 58 83-14-9-25-25-31-39-19 23-54 37-95 38z" fill="#1e293b"/>
-</svg>
